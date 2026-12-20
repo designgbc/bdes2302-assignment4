@@ -1,0 +1,202 @@
+[
+  {
+    "month": "Jan",
+    "date": "Jan 14, 2026",
+    "title": "Notes from Underground",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Classic",
+    "mood": 4,
+    "pages": 136,
+    "note": "An opening that catches the static inside the room at its most exposed."
+  },
+  {
+    "month": "Jan",
+    "date": "Jan 29, 2026",
+    "title": "The Sorrows of Young Werther",
+    "author": "Johann Wolfgang von Goethe",
+    "genre": "Lyrical",
+    "mood": 3,
+    "pages": 168,
+    "note": "The air thins out with every letter, as if about to break."
+  },
+  {
+    "month": "Feb",
+    "date": "Feb 12, 2026",
+    "title": "White Nights",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Lyrical",
+    "mood": 5,
+    "pages": 96,
+    "note": "Brief, yet leaving behind that strange clarity before dawn."
+  },
+  {
+    "month": "Feb",
+    "date": "Feb 26, 2026",
+    "title": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "genre": "Dark",
+    "mood": 3,
+    "pages": 92,
+    "note": "A cold, domestic anatomy of being trapped indoors."
+  },
+  {
+    "month": "Mar",
+    "date": "Mar 11, 2026",
+    "title": "The Red and the Black",
+    "author": "Stendhal",
+    "genre": "Classic",
+    "mood": 6,
+    "pages": 592,
+    "note": "A long climb where pride and delicacy sit side by side."
+  },
+  {
+    "month": "Mar",
+    "date": "Mar 27, 2026",
+    "title": "Diary of a Madman",
+    "author": "Nikolai Gogol",
+    "genre": "Dark",
+    "mood": 4,
+    "pages": 96,
+    "note": "The razor-thin line between irony and fracture."
+  },
+  {
+    "month": "Apr",
+    "date": "Apr 15, 2026",
+    "title": "Oblomov",
+    "author": "Ivan Goncharov",
+    "genre": "Philosophical",
+    "mood": 5,
+    "pages": 576,
+    "note": "A defense of slowing down—refusing to leave the room."
+  },
+  {
+    "month": "May",
+    "date": "May 04, 2026",
+    "title": "Fathers and Sons",
+    "author": "Ivan Turgenev",
+    "genre": "Classic",
+    "mood": 6,
+    "pages": 288,
+    "note": "The quiet equilibrium of generational friction."
+  },
+  {
+    "month": "May",
+    "date": "May 22, 2026",
+    "title": "The Death of Ivan Ilyich",
+    "author": "Leo Tolstoy",
+    "genre": "Philosophical",
+    "mood": 4,
+    "pages": 112,
+    "note": "A polished life turning suddenly transparent."
+  },
+  {
+    "month": "Jun",
+    "date": "Jun 10, 2026",
+    "title": "Old Goriot",
+    "author": "Honoré de Balzac",
+    "genre": "Classic",
+    "mood": 6,
+    "pages": 328,
+    "note": "City appetite and an unreturned devotion."
+  },
+  {
+    "month": "Jun",
+    "date": "Jun 28, 2026",
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Philosophical",
+    "mood": 7,
+    "pages": 840,
+    "note": "Walking through a vast cathedral in the middle of summer."
+  },
+  {
+    "month": "Jul",
+    "date": "Jul 16, 2026",
+    "title": "Madame Bovary",
+    "author": "Gustave Flaubert",
+    "genre": "Lyrical",
+    "mood": 5,
+    "pages": 384,
+    "note": "Every sentence burnished; provincial boredom cut sharp."
+  },
+  {
+    "month": "Aug",
+    "date": "Aug 05, 2026",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Classic",
+    "mood": 7,
+    "pages": 336,
+    "note": "Justice and childhood under a warm summer shade."
+  },
+  {
+    "month": "Aug",
+    "date": "Aug 24, 2026",
+    "title": "Selected Notebooks",
+    "author": "Stendhal",
+    "genre": "Classic",
+    "mood": 6,
+    "pages": 240,
+    "note": "A quieter waypoint, closer to a working journal."
+  },
+  {
+    "month": "Sep",
+    "date": "Sep 13, 2026",
+    "title": "Les Misérables (Excerpts)",
+    "author": "Victor Hugo",
+    "genre": "Philosophical",
+    "mood": 7,
+    "pages": 420,
+    "note": "The weight of mercy and a massive human chorus."
+  },
+  {
+    "month": "Sep",
+    "date": "Sep 29, 2026",
+    "title": "Blindness",
+    "author": "José Saramago",
+    "genre": "Dark",
+    "mood": 4,
+    "pages": 328,
+    "note": "Unpunctuated prose with a suffocating, hypnotic pulse."
+  },
+  {
+    "month": "Oct",
+    "date": "Oct 18, 2026",
+    "title": "The Castle",
+    "author": "Franz Kafka",
+    "genre": "Dark",
+    "mood": 5,
+    "pages": 368,
+    "note": "Doors that never quite close in autumn fog."
+  },
+  {
+    "month": "Nov",
+    "date": "Nov 07, 2026",
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "genre": "Classic",
+    "mood": 7,
+    "pages": 864,
+    "note": "Railways, drawing rooms, and interior unraveling."
+  },
+  {
+    "month": "Nov",
+    "date": "Nov 25, 2026",
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "genre": "Dark",
+    "mood": 6,
+    "pages": 392,
+    "note": "A stone house where the wind never settles."
+  },
+  {
+    "month": "Dec",
+    "date": "Dec 14, 2026",
+    "title": "Life and Fate",
+    "author": "Vasily Grossman",
+    "genre": "Philosophical",
+    "mood": 8,
+    "pages": 760,
+    "note": "The heaviest, clearest closing note of the year."
+  }
+]
