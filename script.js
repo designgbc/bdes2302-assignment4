@@ -3,31 +3,55 @@ async function loadBooks() {
   return res.json();
 }
 
-function renderCards(books) {
-  const container = document.getElementById("sec-log");
-  container.innerHTML = books
-    .map(
-      (b) => `
-      <article class="tumblr-card p-4 flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between meta-font text-[11px] text-neutral-400 mb-2">
-            <span>${b.genre}</span>
-            <span>${b.date}</span>
-          </div>
-          <h3 class="text-base font-semibold text-neutral-900">${b.title}</h3>
-          <p class="meta-font text-xs text-neutral-500 mb-3">${b.author}</p>
-          <blockquote class="border-l-2 border-neutral-900 pl-3 text-sm text-neutral-700 leading-relaxed">
-            ${b.note}
-          </blockquote>
-        </div>
-        <div class="mt-4 pt-2 border-t border-neutral-100 flex items-center justify-between meta-font text-[11px] text-neutral-400">
-          <span>${b.pages} pp.</span>
+function padNum(n) {
+  return String(n).padStart(2, "0");
+}
+
+function buildBookCard(b) {
+  return `
+    <article class="tumblr-card p-7 min-h-[340px] flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between text-sm text-[#777777] mb-4">
+          <span>${b.genre.toLowerCase()}:</span>
           <span>mood ${b.mood}/10</span>
         </div>
-      </article>
-    `
-    )
-    .join("");
+        ${b.cover
+      ? `<img src="${b.cover}" alt="${b.title}" class="w-full max-h-80 object-cover border border-[#e5e5e5] mb-5" />`
+      : ""
+    }
+        <h3 class="text-[21px] font-normal text-[#141414] leading-snug">${b.title}</h3>
+        <p class="text-sm text-[#6b6b6b] mt-1 mb-4">${b.author} · ${b.pages} pp.</p>
+        <div class="tumblr-quote">
+          ${b.note}
+        </div>
+        <p class="text-sm text-[#777777] mt-4">(via mercan)</p>
+      </div>
+      <div class="tumblr-footer">
+        <div class="tumblr-actions"><span>↻</span><span>♡</span><span>⇪</span></div>
+        <span>#${padNum(b.index)}</span>
+      </div>
+    </article>
+  `;
+}
+
+function estimateWeight(b) {
+  return 260 + (b.note ? b.note.length * 0.9 : 0) + (b.cover ? 220 : 0);
+}
+
+function renderCards(books) {
+  const cols = [
+    document.getElementById("col-1"),
+    document.getElementById("col-2"),
+    document.getElementById("col-3")
+  ];
+
+  const weights = [520, 980, 560];
+
+  books.forEach((b) => {
+    const targetIdx = weights.indexOf(Math.min(...weights));
+    cols[targetIdx].insertAdjacentHTML("beforeend", buildBookCard(b));
+    weights[targetIdx] += estimateWeight(b);
+  });
 }
 
 function renderCharts(books) {
@@ -35,17 +59,17 @@ function renderCharts(books) {
   new Chart(moodCtx, {
     type: "line",
     data: {
-      labels: books.map((b) => `${b.month} · ${b.title.split(" ")[0]}`),
+      labels: books.map((b) => `#${padNum(b.index)}`),
       datasets: [
         {
           label: "Mood",
           data: books.map((b) => b.mood),
-          borderColor: "#111111",
-          backgroundColor: "rgba(127, 29, 29, 0.12)",
-          borderWidth: 1.5,
+          borderColor: "#141414",
+          backgroundColor: "rgba(139, 30, 36, 0.10)",
+          borderWidth: 1.8,
           tension: 0.25,
-          pointRadius: 3,
-          pointBackgroundColor: "#7f1d1d"
+          pointRadius: 3.5,
+          pointBackgroundColor: "#8b1e24"
         }
       ]
     },
@@ -54,8 +78,8 @@ function renderCharts(books) {
       maintainAspectRatio: false,
       plugins: { legend: { display: false } },
       scales: {
-        y: { min: 0, max: 10, ticks: { stepSize: 2 } },
-        x: { ticks: { maxRotation: 45, font: { size: 10 } } }
+        y: { min: 0, max: 10, ticks: { stepSize: 2, font: { size: 12 } } },
+        x: { ticks: { font: { size: 11 } } }
       }
     }
   });
@@ -65,24 +89,33 @@ function renderCharts(books) {
     counts[b.genre] = (counts[b.genre] || 0) + 1;
   });
 
-  const genreCtx = document.getElementById("genreChart");
-  new Chart(genreCtx, {
-    type: "bar",
+  const pieCtx = document.getElementById("genrePieChart");
+  new Chart(pieCtx, {
+    type: "pie",
     data: {
       labels: Object.keys(counts),
       datasets: [
         {
-          label: "Books",
           data: Object.values(counts),
-          backgroundColor: ["#111111", "#525252", "#7f1d1d", "#a3a3a3"]
+          backgroundColor: ["#141414", "#8b1e24", "#666666", "#bdbdbd"],
+          borderColor: "#ffffff",
+          borderWidth: 2
         }
       ]
     },
     options: {
       responsive: true,
       maintainAspectRatio: false,
-      plugins: { legend: { display: false } },
-      scales: { y: { beginAtZero: true, ticks: { stepSize: 2 } } }
+      plugins: {
+        legend: {
+          position: "bottom",
+          labels: {
+            font: { size: 13 },
+            padding: 16,
+            boxWidth: 13
+          }
+        }
+      }
     }
   });
 }

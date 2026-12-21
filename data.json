@@ -1,202 +1,212 @@
 [
   {
-    "month": "Jan",
-    "date": "Jan 14, 2026",
-    "title": "Notes from Underground",
-    "author": "Fyodor Dostoevsky",
-    "genre": "Classic",
-    "mood": 4,
-    "pages": 136,
-    "note": "An opening that catches the static inside the room at its most exposed."
+    "index": 1,
+    "title": "Madonna in a Fur Coat",
+    "author": "Sabahattin Ali",
+    "genre": "Lyrical",
+    "mood": 6,
+    "pages": 160,
+    "cover": "covers/madonna.jpg",
+    "note": "Quiet longing held inside a single portrait; lingers long after the final page."
   },
   {
-    "month": "Jan",
-    "date": "Jan 29, 2026",
-    "title": "The Sorrows of Young Werther",
-    "author": "Johann Wolfgang von Goethe",
-    "genre": "Lyrical",
-    "mood": 3,
-    "pages": 168,
-    "note": "The air thins out with every letter, as if about to break."
-  },
-  {
-    "month": "Feb",
-    "date": "Feb 12, 2026",
-    "title": "White Nights",
-    "author": "Fyodor Dostoevsky",
-    "genre": "Lyrical",
+    "index": 2,
+    "title": "Black Ice",
+    "author": "Becca Fitzpatrick",
+    "genre": "Dark",
     "mood": 5,
-    "pages": 96,
-    "note": "Brief, yet leaving behind that strange clarity before dawn."
+    "pages": 415,
+    "cover": "covers/black.jpg",
+    "note": "Snowbound survival tension where loyalty and danger keep trading places."
   },
   {
-    "month": "Feb",
-    "date": "Feb 26, 2026",
+    "index": 3,
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "genre": "Classic",
+    "mood": 8,
+    "pages": 1276,
+    "cover": "covers/thecount.jpg",
+    "note": "Monumental patience, vengeance, and a vast architectural arc."
+  },
+  {
+    "index": 4,
+    "title": "Seven Beautiful Men (Yedi Güzel Adam)",
+    "author": "Cahit Zarifoğlu",
+    "genre": "Lyrical",
+    "mood": 7,
+    "pages": 144,
+    "cover": "covers/seven.jpg",
+    "note": "Fragmented, poetic, and charged with an inner restlessness."
+  },
+  {
+    "index": 5,
+    "title": "The Sign Children (İşaret Çocuklari)",
+    "author": "Cahit Zarifoğlu",
+    "genre": "Dark",
+    "mood": 4,
+    "pages": 120,
+    "cover": "covers/thesign.jpg",
+    "note": "Sparse, unsettling signals between people who barely touch."
+  },
+  {
+    "index": 6,
+    "title": "The Devil Within",
+    "author": "Sabahattin Ali",
+    "genre": "Dark",
+    "mood": 4,
+    "pages": 256,
+    "cover": "covers/thedevil.jpg",
+    "note": "Social pressure and moral compromise traced without sentimentality."
+  },
+  {
+    "index": 7,
+    "title": "The Loser",
+    "author": "Thomas Bernhard",
+    "genre": "Philosophical",
+    "mood": 5,
+    "pages": 208,
+    "cover": "covers/theloser.jpg",
+    "note": "Obsessive, musical monologue—sharp, exhausting, and impossible to put down."
+  },
+  {
+    "index": 8,
+    "title": "Rules of Civility",
+    "author": "Amor Towles",
+    "genre": "Lyrical",
+    "mood": 7,
+    "pages": 335,
+    "cover": "covers/rules.jpg",
+    "note": "1930s New York elegance, sharp dialogue, and quiet emotional reinvention."
+  },
+  {
+    "index": 9,
+    "title": "The Art of Loving",
+    "author": "Erich Fromm",
+    "genre": "Philosophical",
+    "mood": 7,
+    "pages": 180,
+    "cover": "covers/theart.jpg",
+    "note": "Treats affection as discipline and craft rather than mere impulse."
+  },
+  {
+    "index": 10,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "Classic",
+    "mood": 8,
+    "pages": 432,
+    "cover": "covers/pride.jpg",
+    "note": "Wit, misreading, and social choreography that stays razor-sharp."
+  },
+  {
+    "index": 11,
+    "title": "The Education of the Will",
+    "author": "Jules Payot",
+    "genre": "Philosophical",
+    "mood": 6,
+    "pages": 240,
+    "cover": "covers/theeducation.jpg",
+    "note": "Old-school self-command—methodical, austere, occasionally grounding."
+  },
+  {
+    "index": 12,
+    "title": "Twenty-Four Hours in the Life of a Woman",
+    "author": "Stefan Zweig",
+    "genre": "Dark",
+    "mood": 5,
+    "pages": 112,
+    "cover": "covers/twentyfour.jpg",
+    "note": "A single day compressed until obsession feels inevitable."
+  },
+  {
+    "index": 13,
+    "title": "The Captain's Daughter",
+    "author": "Alexander Pushkin",
+    "genre": "Classic",
+    "mood": 7,
+    "pages": 208,
+    "cover": "covers/thecaptains.jpg",
+    "note": "Honor and survival told with brisk, unhurried clarity."
+  },
+  {
+    "index": 14,
+    "title": "The Lily of the Valley",
+    "author": "Honoré de Balzac",
+    "genre": "Lyrical",
+    "mood": 6,
+    "pages": 368,
+    "cover": "covers/thelily.jpg",
+    "note": "Devotion turned into an elaborate, fragile landscape."
+  },
+  {
+    "index": 15,
     "title": "The Metamorphosis",
     "author": "Franz Kafka",
     "genre": "Dark",
     "mood": 3,
-    "pages": 92,
-    "note": "A cold, domestic anatomy of being trapped indoors."
-  },
-  {
-    "month": "Mar",
-    "date": "Mar 11, 2026",
-    "title": "The Red and the Black",
-    "author": "Stendhal",
-    "genre": "Classic",
-    "mood": 6,
-    "pages": 592,
-    "note": "A long climb where pride and delicacy sit side by side."
-  },
-  {
-    "month": "Mar",
-    "date": "Mar 27, 2026",
-    "title": "Diary of a Madman",
-    "author": "Nikolai Gogol",
-    "genre": "Dark",
-    "mood": 4,
     "pages": 96,
-    "note": "The razor-thin line between irony and fracture."
+    "cover": "covers/themetamorphosis.jpg",
+    "note": "Domestic alienation at room temperature."
   },
   {
-    "month": "Apr",
-    "date": "Apr 15, 2026",
-    "title": "Oblomov",
-    "author": "Ivan Goncharov",
-    "genre": "Philosophical",
-    "mood": 5,
-    "pages": 576,
-    "note": "A defense of slowing down—refusing to leave the room."
-  },
-  {
-    "month": "May",
-    "date": "May 04, 2026",
-    "title": "Fathers and Sons",
-    "author": "Ivan Turgenev",
-    "genre": "Classic",
-    "mood": 6,
-    "pages": 288,
-    "note": "The quiet equilibrium of generational friction."
-  },
-  {
-    "month": "May",
-    "date": "May 22, 2026",
-    "title": "The Death of Ivan Ilyich",
-    "author": "Leo Tolstoy",
-    "genre": "Philosophical",
-    "mood": 4,
-    "pages": 112,
-    "note": "A polished life turning suddenly transparent."
-  },
-  {
-    "month": "Jun",
-    "date": "Jun 10, 2026",
-    "title": "Old Goriot",
-    "author": "Honoré de Balzac",
-    "genre": "Classic",
-    "mood": 6,
-    "pages": 328,
-    "note": "City appetite and an unreturned devotion."
-  },
-  {
-    "month": "Jun",
-    "date": "Jun 28, 2026",
-    "title": "The Brothers Karamazov",
-    "author": "Fyodor Dostoevsky",
-    "genre": "Philosophical",
-    "mood": 7,
-    "pages": 840,
-    "note": "Walking through a vast cathedral in the middle of summer."
-  },
-  {
-    "month": "Jul",
-    "date": "Jul 16, 2026",
-    "title": "Madame Bovary",
-    "author": "Gustave Flaubert",
+    "index": 16,
+    "title": "Letters to Milena",
+    "author": "Franz Kafka",
     "genre": "Lyrical",
-    "mood": 5,
-    "pages": 384,
-    "note": "Every sentence burnished; provincial boredom cut sharp."
-  },
-  {
-    "month": "Aug",
-    "date": "Aug 05, 2026",
-    "title": "To Kill a Mockingbird",
-    "author": "Harper Lee",
-    "genre": "Classic",
-    "mood": 7,
-    "pages": 336,
-    "note": "Justice and childhood under a warm summer shade."
-  },
-  {
-    "month": "Aug",
-    "date": "Aug 24, 2026",
-    "title": "Selected Notebooks",
-    "author": "Stendhal",
-    "genre": "Classic",
-    "mood": 6,
-    "pages": 240,
-    "note": "A quieter waypoint, closer to a working journal."
-  },
-  {
-    "month": "Sep",
-    "date": "Sep 13, 2026",
-    "title": "Les Misérables (Excerpts)",
-    "author": "Victor Hugo",
-    "genre": "Philosophical",
-    "mood": 7,
-    "pages": 420,
-    "note": "The weight of mercy and a massive human chorus."
-  },
-  {
-    "month": "Sep",
-    "date": "Sep 29, 2026",
-    "title": "Blindness",
-    "author": "José Saramago",
-    "genre": "Dark",
     "mood": 4,
-    "pages": 328,
-    "note": "Unpunctuated prose with a suffocating, hypnotic pulse."
+    "pages": 288,
+    "cover": "covers/letters.jpg",
+    "note": "Intimacy negotiated through distance, fear, and hyper-awareness."
   },
   {
-    "month": "Oct",
-    "date": "Oct 18, 2026",
-    "title": "The Castle",
+    "index": 17,
+    "title": "Disquiet",
+    "author": "Zülfü Livaneli",
+    "genre": "Philosophical",
+    "mood": 5,
+    "pages": 144,
+    "cover": "covers/disquiet.jpg",
+    "note": "A quiet reckoning with guilt and inherited silence."
+  },
+  {
+    "index": 18,
+    "title": "Yabanci: Şahmeran",
+    "author": "Öznur Yildirim",
+    "genre": "Dark",
+    "mood": 6,
+    "pages": 512,
+    "cover": "covers/yabanci1.jpg",
+    "note": "Mythic tension and charged obsession carried across long chapters."
+  },
+  {
+    "index": 19,
+    "title": "Yabanci: Veyl",
+    "author": "Öznur Yildirim",
+    "genre": "Dark",
+    "mood": 6,
+    "pages": 528,
+    "cover": "covers/yabanci2.jpg",
+    "note": "Broader stakes, sharper edges, same nocturnal pull."
+  },
+  {
+    "index": 20,
+    "title": "Letter to His Father",
     "author": "Franz Kafka",
     "genre": "Dark",
-    "mood": 5,
-    "pages": 368,
-    "note": "Doors that never quite close in autumn fog."
+    "mood": 3,
+    "pages": 112,
+    "cover": "covers/letter.jpg",
+    "note": "Every sentence sounds like a courtroom draft written in the dark."
   },
   {
-    "month": "Nov",
-    "date": "Nov 07, 2026",
-    "title": "Anna Karenina",
-    "author": "Leo Tolstoy",
-    "genre": "Classic",
+    "index": 21,
+    "title": "A Perfect Day",
+    "author": "Richard Paul Evans",
+    "genre": "Lyrical",
     "mood": 7,
-    "pages": 864,
-    "note": "Railways, drawing rooms, and interior unraveling."
-  },
-  {
-    "month": "Nov",
-    "date": "Nov 25, 2026",
-    "title": "Wuthering Heights",
-    "author": "Emily Brontë",
-    "genre": "Dark",
-    "mood": 6,
-    "pages": 392,
-    "note": "A stone house where the wind never settles."
-  },
-  {
-    "month": "Dec",
-    "date": "Dec 14, 2026",
-    "title": "Life and Fate",
-    "author": "Vasily Grossman",
-    "genre": "Philosophical",
-    "mood": 8,
-    "pages": 760,
-    "note": "The heaviest, clearest closing note of the year."
+    "pages": 176,
+    "cover": "covers/perfect.jpg",
+    "note": "A softer exhale at the end of the archive."
   }
 ]
